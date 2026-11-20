@@ -1,6 +1,6 @@
 # Ex.No: 7  Implementation of Simple Pathfinding with Obstacles
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE:20-11-26                                                                            
+### REGISTER NUMBER : 212224240082
 ### AIM: 
 To write a program to pathfinding using AI navigation 
 ### Algorithm:
@@ -81,12 +81,13 @@ transform.position = startPos + new Vector3(movement, 0, 0);
 ### Output:
 
 
+<img width="1917" height="1198" alt="Screenshot 2026-11-20 091224" src="https://github.com/user-attachments/assets/86e0cc17-3db6-46b7-b7fe-5eccb0ed1db0" />
 
 
+<img width="1917" height="1198" alt="Screenshot 2026-11-20 091257" src="https://github.com/user-attachments/assets/ed7a0b48-3c39-409e-8333-1bd4ec650603" />
 
 
-
-
+<img width="1917" height="1195" alt="Screenshot 2026-11-20 091307" src="https://github.com/user-attachments/assets/73ed1ecf-801b-41e3-8ed0-23451924c32a" />
 
 ### Result:
 Thus the simple path finding  behavior was implemented using AI navigation successfully.
